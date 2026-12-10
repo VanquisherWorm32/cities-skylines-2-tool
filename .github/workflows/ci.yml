@@ -1,0 +1,9 @@
+name: sh-6r38bdf281
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# wpy2-05fa
