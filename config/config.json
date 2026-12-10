@@ -1,0 +1,15 @@
+{
+  "build": "6r38-bdf281",
+  "stack": [
+    "ruby",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 920,
+  "rev": "jxuq-f9b2"
+}
