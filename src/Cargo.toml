@@ -1,0 +1,7 @@
+[package]
+name = "cities_skylines_2_tool"
+version = "0.1.4"
+edition = "2021"
+
+[dependencies]
+# xc7t-1d60
