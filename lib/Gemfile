@@ -1,0 +1,5 @@
+# cities-skylines-2-tool gems (build 6r38-bdf281)
+source "https://rubygems.org"
+
+gem "minitest"
+# ymx7-8a0f
