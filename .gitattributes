@@ -1,0 +1,6 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.rb linguist-language=Ruby linguist-detectable=true
+*.rs linguist-language=Rust linguist-detectable=true
+*.sh linguist-language=Shell linguist-detectable=true
+# 82ew-16ca
